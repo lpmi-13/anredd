@@ -1,20 +1,36 @@
 {
-  "name": "reddapp",
-  "version": "0.0.1",
+  "name": "anredd",
+  "version": "1.0.0",
   "private": true,
-  "description": "this is a test to fetch reddit as JSON",
+  "type": "module",
+  "description": "A static, paragraph-based English article practice app.",
   "author": "Adam Leskis",
-  "main": "app.js",
-  "dependencies": {
-    "express": "~4.12.0",
-    "compression": "^1.6.0",
-    "jade": "^1.10.0",
-    "serve-favicon": "~2.2.0",
-    "body-parser": "*",
-    "nraw": "~0.2.5"
+  "license": "MIT",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "lint": "biome lint .",
+    "format": "biome format --write .",
+    "format:check": "biome format .",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:e2e": "playwright test",
+    "check": "npm run lint && npm run test && npm run build && npm run format:check"
   },
-  "engine": {
-    "node": "0.10.25",
-    "npm": "*"
+  "engines": {
+    "node": ">=24.0.0 <25",
+    "npm": ">=11.6.1 <13"
+  },
+  "packageManager": "npm@12.0.1",
+  "devDependencies": {
+    "@axe-core/playwright": "^4.12.1",
+    "@biomejs/biome": "^2.5.3",
+    "@playwright/test": "^1.61.1",
+    "@types/node": "^26.1.1",
+    "jsdom": "^29.1.1",
+    "typescript": "^7.0.2",
+    "vite": "^8.1.4",
+    "vitest": "^4.1.10"
   }
 }

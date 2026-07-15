@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>A(n)Redd</title>
+  <path d="M5 3h41l13 13v45H5Z" fill="#27233f"/>
+  <path d="M46 3v13h13Z" fill="#7772e8"/>
+  <path d="M5 53h54v8H5Z" fill="#c9ef69"/>
+  <path d="m13 49 12.4-34h9.4l12.4 34h-8.6L36 41H24l-2.5 8Zm13.5-15.5h7.2l-3.6-11.2Z" fill="#f1f3f8"/>
+  <circle cx="48" cy="43" r="8" fill="#c9ef69"/>
+  <path d="M44.6 46.5v-7h2.2l.2 1c.6-.8 1.5-1.2 2.6-1.2 1.7 0 2.8 1.1 2.8 3.2v4h-2.5v-3.7c0-1-.4-1.5-1.2-1.5-1 0-1.6.7-1.6 2v3.2Z" fill="#27233f"/>
+</svg>

@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Practice a, an, and the by restoring every missing article in real, attributed paragraphs."
+    />
+    <meta name="application-name" content="A(n)Redd" />
+    <meta name="theme-color" content="#27233f" />
+
+    <link rel="canonical" href="https://anredd.netlify.app/" />
+    <link rel="icon" href="/favicon.svg?v=2" type="image/svg+xml" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="A(n)Redd" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:url" content="https://anredd.netlify.app/" />
+    <meta property="og:title" content="A(n)Redd — Read more. Notice more." />
+    <meta
+      property="og:description"
+      content="Restore a, an, and the in complete paragraphs about topics you choose."
+    />
+    <meta property="og:image" content="https://anredd.netlify.app/social-preview.png" />
+    <meta
+      property="og:image:secure_url"
+      content="https://anredd.netlify.app/social-preview.png"
+    />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="A(n)Redd paragraph practice: Read more. Notice more."
+    />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="A(n)Redd — Read more. Notice more." />
+    <meta
+      name="twitter:description"
+      content="Restore a, an, and the in complete paragraphs about topics you choose."
+    />
+    <meta name="twitter:image" content="https://anredd.netlify.app/social-preview.png" />
+    <meta
+      name="twitter:image:alt"
+      content="A(n)Redd paragraph practice: Read more. Notice more."
+    />
+    <title>A(n)Redd — English article practice in paragraphs</title>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to practice</a>
+
+    <header class="site-header">
+      <a class="brand" href="/" aria-label="A(n)Redd home">
+        <span>A(n)Redd</span>
+      </a>
+      <a class="header-link" href="#how-it-works">How it works</a>
+    </header>
+
+    <main id="main-content">
+      <section class="hero" id="intro-section" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span></span> Whole paragraphs, sharper instincts</p>
+          <h1 id="hero-title">Read more.<br /><em>Notice more.</em></h1>
+          <p class="hero-intro">
+            Choose a topic, read a complete paragraph, and restore every missing
+            <strong>a</strong>, <strong>an</strong>, and <strong>the</strong>.
+          </p>
+
+          <form class="search-form" id="topic-form" novalidate>
+            <label for="topic-input">What would you like to read about?</label>
+            <div class="search-control">
+              <input
+                id="topic-input"
+                name="topic"
+                type="search"
+                placeholder="Try oceans, cinema, space…"
+                autocomplete="off"
+                maxlength="80"
+                aria-describedby="topic-hint topic-error"
+                required
+              />
+              <button class="primary-button" id="search-button" type="submit">
+                <span class="button-label">Find a paragraph</span>
+                <span class="button-arrow" aria-hidden="true">↗</span>
+              </button>
+            </div>
+            <p class="form-error" id="topic-error" aria-live="polite"></p>
+            <p class="search-hint" id="topic-hint">
+              Or try
+              <button type="button" class="topic-chip" data-topic="oceans">oceans</button>
+              <button type="button" class="topic-chip" data-topic="cinema">cinema</button>
+              <button type="button" class="topic-chip" data-topic="space exploration">
+                space exploration
+              </button>
+            </p>
+
+            <fieldset class="mode-picker">
+              <legend>Choose your challenge</legend>
+              <div class="mode-options">
+                <label>
+                  <input type="radio" name="mode" value="guided" checked />
+                  <span><strong>Guided</strong><small>Every gap is shown</small></span>
+                </label>
+                <label>
+                  <input type="radio" name="mode" value="hard" />
+                  <span><strong>Hard</strong><small>Choose where articles belong</small></span>
+                </label>
+              </div>
+            </fieldset>
+          </form>
+        </div>
+
+        <aside class="hero-card" aria-label="Example paragraph exercise">
+          <div class="example-meta">
+            <span>Reading desk · preview</span>
+            <span class="example-progress">02 / 03</span>
+          </div>
+          <p class="example-paragraph">
+            On <span class="example-gap">a</span> clear night, we can see
+            <span class="example-gap">the</span> edge of our galaxy as
+            <span class="example-gap example-gap-empty">···</span> pale band of light.
+          </p>
+          <div class="example-footer">
+            <span><i></i> Selected article</span>
+            <span>Keep reading →</span>
+          </div>
+        </aside>
+      </section>
+
+      <section class="steps" id="how-it-works" aria-labelledby="steps-title">
+        <div>
+          <p class="eyebrow eyebrow-dark"><span></span> How it works</p>
+          <h2 id="steps-title">Context makes the difference.</h2>
+        </div>
+        <ol>
+          <li><span>01</span><p>Search for a topic that keeps you curious.</p></li>
+          <li><span>02</span><p>Read one complete, real-world paragraph.</p></li>
+          <li><span>03</span><p>Restore every article, then check and refine your choices.</p></li>
+        </ol>
+      </section>
+
+      <div class="status-banner" id="global-status" role="status" aria-live="polite" hidden></div>
+
+      <section class="practice" id="exercise-section" aria-labelledby="exercise-title" hidden>
+        <header class="practice-header">
+          <div>
+            <p class="eyebrow eyebrow-dark"><span></span> Your reading desk</p>
+            <h2 id="exercise-title">A paragraph about <em id="exercise-topic"></em></h2>
+            <p class="practice-help" id="practice-help">
+              Use each inline menu to restore the original article, then check the paragraph.
+            </p>
+          </div>
+          <div class="score-pill" id="score-pill" aria-live="polite">0 / 0 correct</div>
+        </header>
+
+        <article class="reading-card" id="reading-card">
+          <header class="reading-card-header">
+            <div>
+              <p class="reading-label">From Wikipedia</p>
+              <h3 id="source-title">Wikipedia article</h3>
+            </div>
+            <span class="word-count" id="word-count"></span>
+          </header>
+
+          <p class="exercise-paragraph" id="exercise-paragraph"></p>
+
+          <section class="hard-navigator" id="hard-navigator" aria-labelledby="navigator-title" hidden>
+            <div class="hard-navigator-copy">
+              <h4 id="navigator-title">Keyboard insertion cursor</h4>
+              <p id="navigator-help">
+                Use Left and Right to move between words, then press Enter to place an article.
+              </p>
+            </div>
+            <div class="hard-navigator-controls">
+              <button type="button" id="previous-word" aria-label="Move to the previous word">←</button>
+              <button
+                type="button"
+                class="hard-position-button"
+                id="hard-position-button"
+                aria-describedby="navigator-help"
+              >
+                Start keyboard placement
+              </button>
+              <button type="button" id="next-word" aria-label="Move to the next word">→</button>
+            </div>
+            <span class="visually-hidden" id="hard-position-status" aria-live="polite"></span>
+          </section>
+
+          <fieldset class="hard-choice-panel" id="hard-choice-panel" hidden>
+            <legend class="visually-hidden">Choose an article for the highlighted place</legend>
+            <p>Which article belongs in the highlighted place?</p>
+            <div class="hard-choice-actions">
+              <button type="button" data-hard-article="a">a</button>
+              <button type="button" data-hard-article="an">an</button>
+              <button type="button" data-hard-article="the">the</button>
+              <button type="button" class="hard-choice-remove" id="hard-choice-remove">
+                Remove
+              </button>
+              <button type="button" class="hard-choice-cancel" id="hard-choice-cancel">
+                Cancel
+              </button>
+            </div>
+          </fieldset>
+
+          <footer class="reading-source" id="reading-source"></footer>
+        </article>
+
+        <div class="practice-actions">
+          <button class="primary-button primary-button-dark" id="check-answers" type="button">
+            Check the paragraph <span aria-hidden="true">→</span>
+          </button>
+          <button class="secondary-button" id="new-paragraph" type="button">
+            Try another paragraph
+          </button>
+          <button class="hint-button" id="hint-button" type="button" hidden>Use a hint</button>
+          <button class="text-button" id="change-topic" type="button">Change topic</button>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="brand footer-brand">
+        <span>A(n)Redd</span>
+      </div>
+      <p>
+        Paragraphs come from
+        <a href="https://en.wikipedia.org" rel="external">Wikipedia</a>
+        and retain source and license attribution.
+      </p>
+      <p>Made for curious English learners.</p>
+    </footer>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
